@@ -6,11 +6,11 @@ Open https://github.com/riyas2509/riyas2509. This must be the special public rep
 
 ## 2. Replace README.md
 
-Upload the included `README.md` to the repository root and commit it. Keep the `assets` folder in the repository; the animated EchoTech logo is `assets/echotech-pulse.gif`.
+Upload the included `README.md` to the repository root and commit it. The animated EchoTech logo is `echotech-pulse.gif`.
 
 ## 3. Add the contribution animation workflow
 
-Upload `.github/workflows/snake.yml` to the same path in your repository and commit it.
+Upload `snake.yml` to the same path in your repository and commit it.
 
 In the repository, open **Settings → Actions → General → Workflow permissions** and ensure workflows have permission to read and write repository contents. Save if you change it.
 
