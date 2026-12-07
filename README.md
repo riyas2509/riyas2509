@@ -1,199 +1,121 @@
 # Hi, I'm Riya Shah 👋
 
-### AI & Product Builder | Founder & Solo Builder at EchoTech
+### Product-minded AI & ML Undergraduate | Founder at EchoTech
 
-**Product Management • AI • Research • UX • Innovation**
+I enjoy turning ideas into useful digital products by combining **AI, product thinking, research, design, and experimentation.**
 
-I'm an Artificial Intelligence & Machine Learning undergraduate at JG University, interested in building meaningful digital products at the intersection of technology, business, research, and user experience.
+I'm interested in understanding problems, exploring possibilities, and building solutions that connect technology with real-world needs.
 
-I enjoy understanding complex problems, researching opportunities, identifying user needs, shaping product ideas, and translating them into structured digital experiences.
-
-As the Founder & Solo Builder at **EchoTech**, I work across product ideation, feature planning, user workflows, interface decisions, AI-assisted implementation, testing, and product iteration.
-
-🌐 [Portfolio](https://riyas25.vercel.app/) · [EchoTech](https://echotechai.in/) · [LinkedIn](https://www.linkedin.com/in/riya-shah-335056290/)
+[🌐 Portfolio](https://riyas25.vercel.app/) · [🚀 EchoTech](https://echotechai.in/) · [💼 LinkedIn](https://www.linkedin.com/in/riya-shah-335056290/) · [📧 Email](mailto:riyamshah2509@gmail.com)
 
 ---
 
-## 🚀 What I'm Building
+## A little about how I work
 
-### EchoNote — AI Meeting Intelligence & Project Management
+I don't see building a product as just writing code.
 
-A meeting-to-project workflow platform focused on turning conversations into organized information and actionable follow-through.
+My approach usually looks like this:
 
-- Product ideation and feature planning
-- Meeting conversations, decisions, and action-item organization
-- User workflow and product experience design
-- AI-assisted implementation and iterative development
+**Understand → Research → Ideate → Design → Build → Test → Improve**
 
-🌐 [Explore EchoNote](https://echonote-25.vercel.app/)
-
-*Live web application | Development and validation ongoing.*
-
-### EchoTech — Technology with Purpose
-
-An independent venture through which I explore and build digital product experiences, combining product thinking, emerging technologies, research, and practical execution.
-
-🌐 [Visit EchoTech](https://echotechai.in/)
+I enjoy moving between different perspectives:
+- 🔍 **Research:** Understand the problem before jumping to solutions.
+- 💡 **Product thinking:** Explore user needs, features, and practical value.
+- 🎨 **Design:** Think about how people will experience the product.
+- 🤖 **Technology:** Use AI and development tools to turn ideas into working prototypes.
+- 🔄 **Iteration:** Test, learn, refine, and keep improving.
 
 ---
 
-## 🔍 Research & Industry Exploration
+## Selected Work
 
-### AI Adoption & Industry Transformation Research — AMA
+A few projects that represent what I enjoy exploring and building.
 
-During my AI Research Internship at Ahmedabad Management Association (AMA), I worked on research across eight industry sectors:
+### 🎙️ EchoNote
+**AI Meeting Intelligence & Project Workflow Platform**
 
-- Gems & Jewellery
-- Edible Oils & Solvents
-- Ceramics & Sanitaryware
-- Oil & Gas
-- Minerals & Mining
-- Power & Renewable Energy
-- Infrastructure & Real Estate
-- Agro-chemicals & Fertilizers
+Exploring how conversations can become structured knowledge, decisions, action items, and project follow-ups.
 
-**Research areas:**
-- Industry workflows and operational processes
-- AI adoption and technology transformation
-- Automation opportunities
-- Workforce requirements and skill gaps
-- Vocational training and government initiatives
-- Research documentation, stakeholder databases, and presentations
+[Explore EchoNote →](https://echonote-25.vercel.app/)
 
----
+### 🏬 MallMind AI
+**Multilingual Smart Mall Platform**
 
-## 💡 Featured Projects
+A team project exploring a smarter, multilingual mall experience, with a focus on product experience and presentation.
 
-### 1. EchoNote
-**AI Meeting Intelligence & Project Management | Independent Product**
+[Explore MallMind AI →](https://mallmind-ai.vercel.app/)
 
-Exploring how conversations, decisions, and follow-up activities can be connected through a unified product workflow.
+### 🚆 RailQ
+**UX & Product Design Concept**
 
-[Live Application](https://echonote-25.vercel.app/)
+A Figma prototype exploring a digital railway-related user experience.
 
-### 2. MallMind AI
-**Multilingual Smart Mall Platform | Team Project**
+[Explore Prototype →](https://fresco-crumb-27033529.figma.site/)
 
-A smart-mall platform designed around Nexus Ahmedabad One, featuring mall navigation, store discovery, multilingual interaction, and shopping workflows.
+<details>
+<summary><strong>More experiments & projects</strong></summary>
 
-My contributions included:
-- Website interface, layout, and experience refinement
-- Product presentation and visual storytelling
-- Project documentation and communication
+- **Handwritten Character Recognition:** CNN-based character recognition using the EMNIST dataset.
+- **Stock Market Prediction:** Machine learning experimentation with prediction and feature analysis.
+- **DSA Visualizer:** A C-based project exploring visual representations of data structures and algorithms.
+- **Instagram Feature Redesign:** UX research and feature concepts focused on user experience.
 
-[Live Project](https://mallmind-ai.vercel.app/)
-
-### 3. Instagram Feature Redesign
-**UX Research & Feature Concepts**
-
-Explored user experience challenges involving privacy, feed personalization, and media quality.
-
-Developed three solution pillars:
-- Universal Privacy Layer
-- Feed Mode Switcher
-- Media Quality & Creation Upgrade
-
-### 4. RailQ — Smart Railway Experience
-**UX Research & Figma Prototype**
-
-Explored passenger-journey challenges and developed interface and feature concepts around accessibility, navigation, hygiene, and safety.
-
-### 5. OCR — Handwritten Character Recognition
-**Python | CNN | EMNIST**
-
-Developed an educational handwritten-character recognition model using a Convolutional Neural Network and the EMNIST dataset.
-
-### 6. Stock Market Prediction
-**Python | Machine Learning**
-
-Explored stock-market trend prediction through data preprocessing, visualization, model training, evaluation, and prediction-result visualization.
-
-### 7. Data Structures & Algorithms Visualizer
-**C**
-
-Built a console-based visualizer demonstrating Stack, Queue, Binary Search Tree, and Bubble Sort operations through menu-driven interaction and ASCII-based output.
-
-### 8. Sudoku Solver & Generator
-**C**
-
-Created a console-based Sudoku generator, solver, and hint system using logical solving techniques and recursive backtracking.
+</details>
 
 ---
 
-## 🧰 Skills & Tools
+## Beyond Building Products
 
-### Programming
-- C
-- C++
-- Python
-- Java — Basic certification
+I have also worked as an **AI Research Intern at Ahmedabad Management Association (AMA)**, contributing to cross-industry research spanning eight sectors.
 
-### AI & Machine Learning
-- Machine Learning concepts
-- Generative AI concepts
-- CNN-based image classification
-- Data preprocessing
-- Model training and evaluation
-- AI-assisted prototyping
+My work explored industry workflows, technology adoption, AI and automation opportunities, workforce requirements, and skill gaps.
 
-### Product & Research
-- Product ideation and problem framing
-- Feature planning and workflow mapping
-- User-flow design and prototyping
-- Industry and secondary research
-- Comparative analysis and research synthesis
-- AI opportunity research
-- Survey and interview design
-
-### Design & Development Tools
-- Google AI Studio
-- Antigravity
-- OpenAI Codex
-- Figma
-- Canva
-- Git and GitHub
+I'm particularly interested in the intersection of **technology, business, people, and innovation.**
 
 ---
 
-## 🏆 Achievements & Recognition
+## My Toolkit
 
-- **LaunchPad Startup Event:** Top 10 Finalist; pitched EchoNote at Scaler School of Technology.
-- **Google for Startups × Antler Immersion Program 2026:** Selected for the first round.
-- **Naukri Campus Young Turks '26 — HCLTech:** Round 1 merit rank 6,111; Round 2 ranks of 32 in Coding, Data Science & AI and 128 in Marketing & Sales. Certificate of Merit records 98.47 percentile.
-- **HackerRank:** 5-star C++, 5-star C, 2-star Python, and 1-star Java.
+**Languages & Programming**
 
----
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 
-## 📜 Certifications & Learning
+**Product, Design & Development**
 
-- Google Cloud — 12 Skill Badges
-- Google AI Boost Bites — 9 Learning Modules
-- Google Startup School — Prompt-to-Prototype
-- Canva — Canva for Work, Canva's Visual Suite, Work Smarter with AI
-- HackerRank — Java (Basic), Problem Solving (Basic)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
----
+**AI-assisted tools**
 
-## 🤝 Areas I'm Interested In
-
-- Product Management & Product Strategy
-- AI Product Development
-- Product Research & Innovation
-- Business Research & Market Intelligence
-- UX Research & Experience Design
-- Applied AI & Generative AI
-- Entrepreneurship & Startup Operations
-- Human-AI Collaboration
+Google AI Studio · Antigravity · OpenAI Codex
 
 ---
 
-## 📬 Let's Connect
+## What I'm Exploring
 
-- **LinkedIn:** [Riya Shah](https://www.linkedin.com/in/riya-shah-335056290/)
-- **Portfolio:** [riyas25.vercel.app](https://riyas25.vercel.app/)
-- **EchoTech:** [echotechai.in](https://echotechai.in/)
-- **Email:** riyamshah2509@gmail.com
+- AI-powered products and practical applications
+- Product management, strategy, and research
+- Human-centred design and user experience
+- Business research and technology innovation
+- AI-enabled workflows and automation
+- Entrepreneurship and startup building
+
+---
+
+## Let's Connect!
+
+I'm always interested in exchanging ideas, learning from other builders, collaborating on meaningful projects, and exploring opportunities across product, AI, research, and innovation.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/riya-shah-335056290/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-7D5CFF?style=for-the-badge&logo=vercel&logoColor=white)](https://riyas25.vercel.app/)
+[![EchoTech](https://img.shields.io/badge/EchoTech-Explore-34C985?style=for-the-badge)](https://echotechai.in/)
 
 <p align="center">
-  <i>Turning research and ideas into meaningful product experiences.</i>
+  <em>Curious minds. Meaningful ideas. Products worth building.</em>
 </p>
