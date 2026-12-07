@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/echotech-pulse.gif" width="150" alt="EchoTech animated waveform logo" />
+  <img src="echotech-pulse.gif" width="150" alt="EchoTech animated waveform logo" />
   <h1>Hey, I'm Riya Shah 👋</h1>
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1200&color=7D5CFF&center=true&vCenter=true&width=620&lines=Product-minded+AI+Builder;Founder+%40+EchoTech;Research+%2B+Product+%2B+Innovation;Turning+ideas+into+things+that+work." alt="Animated introduction" />
@@ -83,12 +83,5 @@ I like exploring problems, connecting ideas, and turning promising concepts into
 ---
 
 <div align="center">
-  <h3>🐍 My contribution trail</h3>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/riyas2509/riyas2509/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/riyas2509/riyas2509/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/riyas2509/riyas2509/output/github-contribution-grid-snake.svg" />
-  </picture>
-  <br />
   <p><em>Curious minds. Meaningful ideas. Products worth building.</em></p>
 </div>
