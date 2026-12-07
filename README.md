@@ -1,121 +1,94 @@
-# Hi, I'm Riya Shah 👋
-
-### Product-minded AI & ML Undergraduate | Founder at EchoTech
-
-I enjoy turning ideas into useful digital products by combining **AI, product thinking, research, design, and experimentation.**
-
-I'm interested in understanding problems, exploring possibilities, and building solutions that connect technology with real-world needs.
-
-[🌐 Portfolio](https://riyas25.vercel.app/) · [🚀 EchoTech](https://echotechai.in/) · [💼 LinkedIn](https://www.linkedin.com/in/riya-shah-335056290/) · [📧 Email](mailto:riyamshah2509@gmail.com)
-
----
-
-## A little about how I work
-
-I don't see building a product as just writing code.
-
-My approach usually looks like this:
-
-**Understand → Research → Ideate → Design → Build → Test → Improve**
-
-I enjoy moving between different perspectives:
-- 🔍 **Research:** Understand the problem before jumping to solutions.
-- 💡 **Product thinking:** Explore user needs, features, and practical value.
-- 🎨 **Design:** Think about how people will experience the product.
-- 🤖 **Technology:** Use AI and development tools to turn ideas into working prototypes.
-- 🔄 **Iteration:** Test, learn, refine, and keep improving.
+<div align="center">
+  <img src="assets/echotech-pulse.gif" width="150" alt="EchoTech animated waveform logo" />
+  <h1>Hey, I'm Riya Shah 👋</h1>
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1200&color=7D5CFF&center=true&vCenter=true&width=620&lines=Product-minded+AI+Builder;Founder+%40+EchoTech;Research+%2B+Product+%2B+Innovation;Turning+ideas+into+things+that+work." alt="Animated introduction" />
+  </a>
+  <p>AI &amp; ML Undergraduate · Founder at EchoTech · Product-minded Builder</p>
+  <p>
+    <a href="https://riyas25.vercel.app/">Portfolio</a> ·
+    <a href="https://echotechai.in/">EchoTech</a> ·
+    <a href="https://www.linkedin.com/in/riya-shah-335056290/">LinkedIn</a> ·
+    <a href="mailto:riyamshah2509@gmail.com">Email</a>
+  </p>
+</div>
 
 ---
 
-## Selected Work
+### A little about me
 
-A few projects that represent what I enjoy exploring and building.
+I like exploring problems, connecting ideas, and turning promising concepts into useful digital experiences. My work sits around **AI, product thinking, research, design, and innovation**.
 
-### 🎙️ EchoNote
-**AI Meeting Intelligence & Project Workflow Platform**
+`Research` → `Ideate` → `Design` → `Build` → `Improve`
 
-Exploring how conversations can become structured knowledge, decisions, action items, and project follow-ups.
+### Things I've been building ✨
 
-[Explore EchoNote →](https://echonote-25.vercel.app/)
-
-### 🏬 MallMind AI
-**Multilingual Smart Mall Platform**
-
-A team project exploring a smarter, multilingual mall experience, with a focus on product experience and presentation.
-
-[Explore MallMind AI →](https://mallmind-ai.vercel.app/)
-
-### 🚆 RailQ
-**UX & Product Design Concept**
-
-A Figma prototype exploring a digital railway-related user experience.
-
-[Explore Prototype →](https://fresco-crumb-27033529.figma.site/)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎙️ <a href="https://echonote-25.vercel.app/">EchoNote</a></h3>
+      <p>AI meeting intelligence and project workflows — turning conversations into organised knowledge, decisions, and follow-ups.</p>
+      <a href="https://echonote-25.vercel.app/"><img src="https://img.shields.io/badge/Explore-EchoNote-5DA9FF?style=flat-square" alt="Explore EchoNote" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏬 <a href="https://mallmind-ai.vercel.app/">MallMind AI</a></h3>
+      <p>A team project exploring a multilingual, smarter mall experience with a focus on product experience.</p>
+      <a href="https://mallmind-ai.vercel.app/"><img src="https://img.shields.io/badge/Explore-MallMind%20AI-A874FF?style=flat-square" alt="Explore MallMind AI" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎨 <a href="https://fresco-crumb-27033529.figma.site/">RailQ</a></h3>
+      <p>A UX and product design prototype exploring a railway-related digital experience.</p>
+      <a href="https://fresco-crumb-27033529.figma.site/"><img src="https://img.shields.io/badge/View-Prototype-F58AC7?style=flat-square" alt="View RailQ prototype" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔬 Industry &amp; AI Research</h3>
+      <p>Cross-industry research at AMA, exploring business workflows, technology adoption, AI opportunities, and workforce needs across eight sectors.</p>
+      <img src="https://img.shields.io/badge/Focus-Research-34C985?style=flat-square" alt="Research" />
+    </td>
+  </tr>
+</table>
 
 <details>
-<summary><strong>More experiments & projects</strong></summary>
-
-- **Handwritten Character Recognition:** CNN-based character recognition using the EMNIST dataset.
-- **Stock Market Prediction:** Machine learning experimentation with prediction and feature analysis.
-- **DSA Visualizer:** A C-based project exploring visual representations of data structures and algorithms.
-- **Instagram Feature Redesign:** UX research and feature concepts focused on user experience.
-
+  <summary><strong>More experiments &amp; projects</strong></summary>
+  <ul>
+    <li><strong>Handwritten Character Recognition</strong> — CNN-based recognition using EMNIST.</li>
+    <li><strong>Stock Market Prediction</strong> — machine-learning experimentation with feature analysis.</li>
+    <li><strong>DSA Visualizer</strong> — a C project exploring visual representations of data structures and algorithms.</li>
+    <li><strong>Instagram Feature Redesign</strong> — UX research and feature concepts.</li>
+  </ul>
 </details>
 
----
+### My toolkit 🧩
 
-## Beyond Building Products
-
-I have also worked as an **AI Research Intern at Ahmedabad Management Association (AMA)**, contributing to cross-industry research spanning eight sectors.
-
-My work explored industry workflows, technology adoption, AI and automation opportunities, workforce requirements, and skill gaps.
-
-I'm particularly interested in the intersection of **technology, business, people, and innovation.**
-
----
-
-## My Toolkit
-
-**Languages & Programming**
-
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-
-**Product, Design & Development**
-
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-
-**AI-assisted tools**
-
-Google AI Studio · Antigravity · OpenAI Codex
-
----
-
-## What I'm Exploring
-
-- AI-powered products and practical applications
-- Product management, strategy, and research
-- Human-centred design and user experience
-- Business research and technology innovation
-- AI-enabled workflows and automation
-- Entrepreneurship and startup building
-
----
-
-## Let's Connect!
-
-I'm always interested in exchanging ideas, learning from other builders, collaborating on meaningful projects, and exploring opportunities across product, AI, research, and innovation.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/riya-shah-335056290/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-7D5CFF?style=for-the-badge&logo=vercel&logoColor=white)](https://riyas25.vercel.app/)
-[![EchoTech](https://img.shields.io/badge/EchoTech-Explore-34C985?style=for-the-badge)](https://echotechai.in/)
-
-<p align="center">
-  <em>Curious minds. Meaningful ideas. Products worth building.</em>
+<p>
+  <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma" />
+  <img src="https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white" alt="Canva" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
 </p>
+
+<sub>Also exploring AI-assisted workflows with Google AI Studio, Antigravity, and OpenAI Codex.</sub>
+
+### What I enjoy exploring 💭
+
+`AI products` · `Product strategy` · `UX` · `Business research` · `Automation` · `Entrepreneurship`
+
+---
+
+<div align="center">
+  <h3>🐍 My contribution trail</h3>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/riyas2509/riyas2509/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/riyas2509/riyas2509/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/riyas2509/riyas2509/output/github-contribution-grid-snake.svg" />
+  </picture>
+  <br />
+  <p><em>Curious minds. Meaningful ideas. Products worth building.</em></p>
+</div>
