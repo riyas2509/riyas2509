@@ -1,10 +1,15 @@
 <div align="center">
-  <img src="echotech-pulse.gif" width="150" alt="EchoTech animated waveform logo" />
-  <h1>Hey, I'm Riya Shah 👋</h1>
+  <h1>
+    <img src="echotech-pulse.gif" width="85" alt="EchoTech logo" />
+    Hey, I'm Riya Shah 👋
+  </h1>
+
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1200&color=7D5CFF&center=true&vCenter=true&width=620&lines=Product-minded+AI+Builder;Founder+%40+EchoTech;Research+%2B+Product+%2B+Innovation;Turning+ideas+into+things+that+work." alt="Animated introduction" />
   </a>
+
   <p>AI &amp; ML Undergraduate · Founder at EchoTech · Product-minded Builder</p>
+
   <p>
     <a href="https://riyas25.vercel.app/">Portfolio</a> ·
     <a href="https://echotechai.in/">EchoTech</a> ·
